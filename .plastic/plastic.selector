@@ -1,0 +1,4 @@
+repository "SmartLighting@tj_c_0147@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
